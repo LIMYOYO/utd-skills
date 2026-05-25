@@ -1,0 +1,21 @@
+{
+  "name": "utd-skills",
+  "version": "0.1.0",
+  "description": "Claude Code skills for writing papers targeting UTD24 business journals — theory development, hypothesis grammar, regression-table rhetoric, identification narratives, and reviewer responses",
+  "owner": {
+    "name": "LIMYOYO"
+  },
+  "plugins": [
+    {
+      "name": "utd-skills",
+      "version": "0.1.0",
+      "source": "./",
+      "description": "Skills for the parts of a UTD24-class business paper where AI tools are weakest today: theory & hypotheses sections, identification strategy, regression-table prose, contribution packaging, and long-form rebuttals.",
+      "author": {
+        "name": "LIMYOYO"
+      },
+      "keywords": ["utd24", "business", "academic", "theory", "hypotheses", "econometrics", "rebuttal", "phd"],
+      "category": "academic"
+    }
+  ]
+}
